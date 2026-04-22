@@ -1,0 +1,19 @@
+{
+  "name": "refactor-architecture",
+  "version": "2.0.0",
+  "description": "A battle-tested methodology for safely refactoring large TypeScript/React codebases from monoliths to modular architecture. Progressive disclosure across 8 phases with explicit skip conditions, 4-level rollback, and a code-validator agent gating every commit.",
+  "agents": [
+    {
+      "name": "code-validator",
+      "path": "agents/code-validator.md",
+      "description": "Validates recently changed code for type errors, lint issues, and refactor-specific hazards (orphaned imports, dynamic imports, circular deps). Trigger proactively after any code change."
+    }
+  ],
+  "skills": [
+    {
+      "name": "refactor",
+      "path": "skills/refactor/SKILL.md",
+      "description": "Use when refactoring a large TypeScript/React codebase with god files, manual state management, scattered realtime subscriptions, or a monolithic API module — and behavior must be preserved. Guides a phased migration with explicit skip conditions, rollback levels, and validation gates."
+    }
+  ]
+}
