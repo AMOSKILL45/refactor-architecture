@@ -18,7 +18,7 @@ Use this plugin when your codebase exhibits at least two of:
 
 **Skip this plugin if:**
 
-- Codebase is under ~10k LOC — manual refactoring is faster.
+- Codebase is under ~10k LOC - manual refactoring is faster.
 - You want a rewrite, not a refactor — this preserves behavior.
 - The monolith is not TS/JS — the re-export pattern depends on ESM.
 - You need something shipped this week — budget in weeks, not days.
